@@ -2,6 +2,8 @@
 
 英検3級・準2級・2級の面接を本番の流れどおりに練習できる Web アプリ。面接官の音声で自動進行し、受験者は話すだけ。
 
+**公開先：https://katahimo.github.io/eiken3r/**
+
 ## 特徴
 
 - **本番の流れを再現**: ノック → 入室 → 面接カード提出 → 名前・挨拶 → 黙読20秒 → 音読 → No.1〜No.3 → カードを裏返す → No.4・No.5（Yes/No と追加質問） → カード返却・退室
@@ -72,7 +74,7 @@
 
 ## GitHub Pages で公開
 
-`.github/workflows/pages.yml` が `main` への push で自動ビルド・デプロイする。初回のみリポジトリの **Settings → Pages → Build and deployment → Source** を **GitHub Actions** に設定。公開URL: `https://<ユーザー名>.github.io/eiken3r/`
+`.github/workflows/pages.yml` が `main` への push で自動ビルド・デプロイする。初回のみリポジトリの **Settings → Pages → Build and deployment → Source** を **GitHub Actions** に設定。公開URL: https://katahimo.github.io/eiken3r/
 
 ## ローカル起動
 
