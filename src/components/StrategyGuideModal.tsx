@@ -1,6 +1,7 @@
 import React from 'react';
 import { Grade } from '../types';
 import { GRADES } from '../lib/grade';
+import { TrademarkNotice } from './TrademarkNotice';
 import { useModal } from '../lib/useModal';
 import { X, BookOpen, CheckCircle, HelpCircle, Award, Volume2, Sparkles } from 'lucide-react';
 
@@ -127,10 +128,10 @@ export const StrategyGuideModal: React.FC<StrategyGuideModalProps> = ({ isOpen, 
             </div>
             <div>
               <h2 className="text-lg font-black text-slate-900">
-                英検{GRADES[grade].label} 2次面接試験 完全攻略ガイド
+                面接 攻略ガイド（{GRADES[grade].label}）
               </h2>
               <p className="text-xs text-slate-500 font-medium">
-                配点・減点されない受け答え・即効スコアアップの法則
+                英検®{GRADES[grade].label}の二次試験対策。配点・受け答え・得点のポイント
               </p>
             </div>
           </div>
@@ -257,10 +258,10 @@ export const StrategyGuideModal: React.FC<StrategyGuideModalProps> = ({ isOpen, 
             <div className="bg-amber-50 rounded-xl p-4 border border-amber-200">
               <div className="flex items-center gap-2 text-amber-900 font-bold mb-1">
                 <HelpCircle className="w-4 h-4 text-amber-600" />
-                <span>「聞き返し (Pardon?)」の公式ルール</span>
+                <span>「聞き返し (Pardon?)」の扱い</span>
               </div>
               <p className="text-xs text-amber-800 leading-relaxed">
-                英検の面接では、聞き取れなかった時に <strong>「Pardon?」や「Could you say that again, please?」と1回聞き返すのは減点されません！</strong>
+                二次試験の面接では、聞き取れなかった時に <strong>「Pardon?」や「Could you say that again, please?」と1回聞き返すのは減点されません！</strong>
                 聞き取れないまま黙り込むのが一番の減点です。堂々と聞き返しましょう。
               </p>
             </div>
@@ -268,10 +269,11 @@ export const StrategyGuideModal: React.FC<StrategyGuideModalProps> = ({ isOpen, 
         </div>
 
         {/* Footer */}
-        <div className="bg-slate-50 px-6 py-4 border-t border-slate-200 flex justify-end">
+        <div className="bg-slate-50 px-6 py-4 border-t border-slate-200 flex flex-col items-end gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <TrademarkNotice className="w-full sm:w-auto" />
           <button
             onClick={onClose}
-            className="px-6 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm cursor-pointer"
+            className="shrink-0 px-6 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm cursor-pointer"
           >
             理解した・閉じる
           </button>

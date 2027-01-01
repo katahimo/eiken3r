@@ -22,6 +22,7 @@ import { Achievement, buildAchievements } from './components/ScoreHero';
 import { cardProgress, dateKey, passedCardCount, practiceStreak } from './lib/stats';
 import { SettingsModal } from './components/SettingsModal';
 import { StrategyGuideModal } from './components/StrategyGuideModal';
+import { TrademarkNotice } from './components/TrademarkNotice';
 import { HistoryScreen } from './components/HistoryScreen';
 import { SessionDetail, loadSessionDetail, saveSessionDetail } from './lib/sessionLog';
 import { useModal } from './lib/useModal';
@@ -469,9 +470,9 @@ export default function App() {
             <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-600 to-sky-500 text-sm font-black text-white">{shownGrade.badge}</div>
             <div className="min-w-0 text-left">
               <div className="truncate text-sm font-black leading-tight sm:text-base">
-                英検{shownGrade.label} 面接<span className="hidden min-[420px]:inline">シミュレーター</span>
+                英語面接<span className="hidden min-[420px]:inline">シミュレーター</span>
               </div>
-              <div className="hidden text-[11px] text-slate-500 sm:block">2次試験（スピーキング）本番形式トレーニング</div>
+              <div className="hidden text-[11px] text-slate-500 sm:block">二次試験の流れに沿った面接練習</div>
             </div>
           </button>
           <div className="ml-auto flex shrink-0 items-center gap-1 sm:gap-1.5">
@@ -717,6 +718,12 @@ export default function App() {
           </div>
         )}
       </main>
+
+      {screen !== 'interview' && (
+        <footer className="border-t border-slate-200 bg-white px-3 py-4 sm:px-5">
+          <TrademarkNotice className="mx-auto max-w-6xl" />
+        </footer>
+      )}
 
       {leave && (
         <div className="fixed inset-0 z-[60] flex items-center justify-center bg-slate-900/60 p-4 backdrop-blur-sm animate-fadeIn" onClick={closeLeave}>

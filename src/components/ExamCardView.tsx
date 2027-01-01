@@ -73,8 +73,7 @@ export const ExamCardView: React.FC<Props> = ({ card, state, timer, timerLabel =
         </div>
         {/* back */}
         <div className="absolute inset-0 flex flex-col items-center justify-center rounded-2xl bg-gradient-to-br from-indigo-900 via-slate-900 to-indigo-950 p-6 text-center text-white shadow-xl [backface-visibility:hidden] [transform:rotateY(180deg)]">
-          <div className="text-5xl font-black tracking-widest opacity-90">英検</div>
-          <div className="mt-1 text-lg font-bold tracking-[0.4em] opacity-70">{grade.cardLabel}</div>
+          <div className="text-3xl font-black tracking-widest opacity-90">{grade.cardLabel}</div>
           <p className="mt-6 text-sm text-indigo-200">
             カードを裏返しました。
             <br />
