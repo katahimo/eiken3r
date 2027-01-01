@@ -6,6 +6,7 @@ import { duePhrases, loadPhrases } from '../lib/phrasebook';
 import type { DrillTab } from './DrillScreen';
 import { AppSettings, ExamCard, Grade, HistoryRecord, InterviewMode } from '../types';
 import { GRADES, GRADE_ORDER } from '../lib/grade';
+import { TRADEMARK_ATTRIBUTION } from './TrademarkNotice';
 import { EXAMINERS } from '../data/examiners';
 import { PASS_LINE } from '../lib/scoring';
 
@@ -160,7 +161,7 @@ export const HomeScreen: React.FC<Props> = ({ cards, settings, history, allHisto
       <section className="flex flex-col gap-5 overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-700 via-indigo-600 to-sky-500 p-6 text-white shadow-xl sm:p-8 lg:flex-row lg:items-center">
         <div className="flex-1">
         <div className="flex items-center gap-2">
-          <div className="text-xs font-bold tracking-widest text-indigo-100">英検{GRADES[settings.grade].label} 二次試験（面接）</div>
+          <div className="text-xs font-bold tracking-widest text-indigo-100">英検®{GRADES[settings.grade].label}の二次試験対策に</div>
         </div>
         <h2 className="mt-1 text-2xl font-black leading-tight sm:text-3xl">面接の練習をしよう</h2>
         <div className="mt-3 inline-flex rounded-xl bg-white/15 p-1 text-sm font-black" role="tablist" aria-label="級を選ぶ">
@@ -179,6 +180,7 @@ export const HomeScreen: React.FC<Props> = ({ cards, settings, history, allHisto
         <p className="mt-2 max-w-2xl text-sm text-indigo-50">
           {GRADES[settings.grade].intro}
         </p>
+        <p className="mt-1 text-xs text-indigo-100">{TRADEMARK_ATTRIBUTION}</p>
         <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1.5">
           <button
             onClick={startRandom}
