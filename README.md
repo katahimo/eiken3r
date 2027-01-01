@@ -2,7 +2,7 @@
 
 英検®3級・準2級・2級の二次試験対策に。二次試験の流れに沿って面接を練習できる Web アプリ。面接官の音声で自動進行し、受験者は話すだけ。
 
-**公開先：https://katahimo.github.io/eiken3r/**
+**公開先：https://interview.katahimo.com/**
 
 > 英検®は、公益財団法人 日本英語検定協会の登録商標です。
 > このコンテンツは、公益財団法人 日本英語検定協会の承認や推奨、その他の検討を受けたものではありません。
@@ -77,7 +77,7 @@
 
 ## GitHub Pages で公開
 
-`.github/workflows/pages.yml` が `main` への push で自動ビルド・デプロイする。初回のみリポジトリの **Settings → Pages → Build and deployment → Source** を **GitHub Actions** に設定。公開URL: https://katahimo.github.io/eiken3r/
+`.github/workflows/pages.yml` が `main` への push で自動ビルド・デプロイする。初回のみリポジトリの **Settings → Pages → Build and deployment → Source** を **GitHub Actions** に設定。公開URL: https://interview.katahimo.com/
 
 ## ローカル起動
 
